@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>A Letter For Puchki 💗</title>
+
+<style>
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  font-family: Georgia, "Times New Roman", serif;
+  background:
+    radial-gradient(circle at 20% 20%, #ffe1e8 0%, transparent 30%),
+    radial-gradient(circle at 80% 80%, #ffd5df 0%, transparent 30%),
+    linear-gradient(135deg, #fff8f9, #ffe9ee);
+
+  color: #3d252b;
+  padding: 30px 15px;
+}
+
+/* BACK BUTTON */
+
+.back-btn {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+
+  border: none;
+  background: rgba(255,255,255,0.8);
+  color: #8f354d;
+
+  padding: 10px 18px;
+  border-radius: 30px;
+
+  font-family: Arial, sans-serif;
+  cursor: pointer;
+
+  box-shadow: 0 5px 20px rgba(100,40,50,0.1);
+  transition: 0.3s;
+
+  z-index: 10;
+}
+
+.back-btn:hover {
+  transform: translateY(-2px);
+}
+
+/* PAGE */
+
+.page {
+  min-height: 100vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 50px 10px;
+}
+
+/* LETTER */
+
+.letter-container {
+  width: 100%;
+  max-width: 750px;
+
+  animation: appear 1.2s ease;
+}
+
+.heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.heading small {
+  font-family: Arial, sans-serif;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  font-size: 12px;
+  color: #aa536a;
+}
+
+.heading h1 {
+  margin-top: 10px;
+  font-size: clamp(38px, 8vw, 65px);
+  color: #81344a;
+}
+
+.letter {
+  position: relative;
+
+  background: #fffaf1;
+
+  padding: 50px;
+
+  border-radius: 10px;
+
+  box-shadow:
+    0 20px 60px rgba(90,40,50,0.12);
+
+  line-height: 2;
+  font-size: 18px;
+}
+
+/* LITTLE HEART */
+
+.letter::before {
+  content: "♥";
+
+  position: absolute;
+
+  top: 18px;
+  right: 25px;
+
+  color: #d9899d;
+
+  font-size: 26px;
+}
+
+.letter p {
+  margin-bottom: 22px;
+}
+
+.signature {
+  text-align: right;
+
+  font-style: italic;
+
+  font-size: 21px;
+
+  color: #8f354d;
+
+  margin-top: 30px;
+}
+
+/* ANIMATION */
+
+@keyframes appear {
+
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+
+  body {
+    padding: 20px 12px;
+  }
+
+  .page {
+    padding-top: 65px;
+  }
+
+  .letter {
+    padding: 35px 23px;
+    font-size: 16px;
+    line-height: 1.9;
+  }
+
+  .heading h1 {
+    font-size: 40px;
+  }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<button
+  class="back-btn"
+  onclick="window.location.href='index.html'">
+
+  ← Back
+
+</button>
+
+
+<div class="page">
+
+  <div class="letter-container">
+
+    <div class="heading">
+
+      <small>From Ron to Puchki</small>
+
+      <h1>A Little Letter 💌</h1>
+
+    </div>
+
+
+    <div class="letter">
+
+      <p>
+        Hey, <strong>Puchki</strong> 💗
+      </p>
+
+      <p>
+        Happy Girlfriend's Day, Babe! 🌷
+      </p>
+
+      <p>
+        I don't know if a website can properly explain
+        how much someone means to you, but I wanted to
+        try anyway.
+      </p>
+
+      <p>
+        Puchki... I hope you are doing well because I am so much concerned about you. What you eat, what you do everything about you is very concerning to me. It's not because you are a kid or because I don't trust you. Actually, it's because I want you to be fine, and yk I can't always be with you for now. So I want you to be self-aware of the things that could harm you and always take care of yourself.
+      </p>
+
+      <p>
+        No matter how much I brag about your personality and your kindness, it's ineffable. The love I have for you, the way I adore you, respect you, and admire you it's beyond words. I respect your decisions because you know what's right and what's wrong, so I leave most things to you. But I am always here to give you suggestions, not because I want to control your life, but because I don't want you to make mistakes or follow a wrong path that could ruin your life or your future.
+      </p>
+
+      <p>
+        I want you to be successful so that people don't call you bondhu like me. I want them to know you for the amazing person you are. My little baby bondhu, my princess... I don't ever want to lose you not this time, not in the next life, not in any lifetime. The thought of losing you terrifies me more than I can ever explain.
+        I can't even imagine how terrifying it is for me to think that another man could touch you other than me. I hope you will always be mine. Please never ever go away from me. And this time, I don't... I do not... I would not wish for you to be happy with someone else in a relationship at all. Maybe that's selfish, maybe it's a little toxic, but that's how deeply I love you. I want the fullest right to own you, my princess. I want to protect you, care for you, stand beside you through everything, and remind you every single day how precious you are to me.
+      </p>
+
+      <p>
+        No matter what happens, I will always choose you. I will always pray for your happiness, your health, your dreams, and your future. Just promise me you'll always take care of yourself, because every smile of yours means the world to me, and every tear of yours breaks my heart. I love you more than words could ever express, my princess.
+      </p>
+
+      <p>
+        Happy Girlfriend's Day, Puchki. 🌸
+      </p>
+
+      <div class="signature">
+        — Ron ❤️
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>
